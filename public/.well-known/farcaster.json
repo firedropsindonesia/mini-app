@@ -1,0 +1,9 @@
+{
+  "frame": {
+    "version": "1",
+    "name": "Fid-Blox",
+    "iconUrl": "https:fidblox/favicon.png",
+    "homeUrl": "https://fidblox.vercel.app/",
+    "splashImageUrl": "https:fidblox.vercel.app/splash.png"
+  }
+}
